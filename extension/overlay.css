@@ -1,0 +1,125 @@
+#ethos-panel {
+  position: fixed;
+  top: 90px;
+  right: 20px;
+  width: 320px;
+  max-height: 80vh;
+  overflow-y: auto;
+  background: #0d1420;
+  color: #e7ecf4;
+  border: 1px solid #1b2536;
+  border-radius: 10px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 13px;
+  z-index: 2147483647;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+#ethos-panel .ethos-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-bottom: 1px solid #1b2536;
+}
+
+#ethos-panel .ethos-logo {
+  font-weight: 700;
+  color: #f0b34c;
+  letter-spacing: 0.02em;
+}
+
+#ethos-panel .ethos-close {
+  background: none;
+  border: none;
+  color: #95a1b6;
+  font-size: 18px;
+  cursor: pointer;
+  line-height: 1;
+}
+#ethos-panel .ethos-close:hover {
+  color: #e7ecf4;
+}
+
+#ethos-panel .ethos-body {
+  padding: 10px 14px 14px;
+}
+
+#ethos-panel .ethos-loading,
+#ethos-panel .ethos-error,
+#ethos-panel .ethos-empty {
+  color: #95a1b6;
+  padding: 12px 2px;
+}
+
+#ethos-panel .ethos-item {
+  display: block;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #1b2536;
+  border-radius: 8px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s;
+}
+#ethos-panel .ethos-item:hover {
+  border-color: #f0b34c;
+}
+
+#ethos-panel .ethos-item-top {
+  display: flex;
+  justify-content: space-between;
+  font-family: monospace;
+  font-size: 11px;
+  color: #95a1b6;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+#ethos-panel .ethos-price {
+  color: #3ed598;
+  font-weight: 700;
+}
+
+#ethos-panel .ethos-title {
+  font-size: 12.5px;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+
+#ethos-panel .ethos-trust-bar {
+  position: relative;
+  background: #1b2536;
+  border-radius: 4px;
+  height: 16px;
+  overflow: hidden;
+  margin-bottom: 4px;
+}
+#ethos-panel .ethos-trust-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: #3ed598;
+  opacity: 0.35;
+}
+#ethos-panel .ethos-trust-label {
+  position: relative;
+  font-size: 10px;
+  font-family: monospace;
+  padding-left: 6px;
+  line-height: 16px;
+}
+
+#ethos-panel .ethos-reasons {
+  margin: 4px 0 0;
+  padding-left: 16px;
+  color: #6c7890;
+  font-size: 11px;
+}
+
+#ethos-panel .ethos-flag {
+  margin-top: 6px;
+  color: #f06a5b;
+  font-size: 11px;
+}
